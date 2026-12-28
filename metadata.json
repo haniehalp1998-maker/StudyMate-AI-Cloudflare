@@ -1,0 +1,6 @@
+{
+  "name": "StudyMate AI",
+  "description": "Personal multilingual AI learning assistant supporting Persian (RTL), English, and French with adaptive Beginner, Intermediate, and Advanced levels.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
